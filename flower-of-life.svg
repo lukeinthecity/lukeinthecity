@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200" role="img" aria-label="Flower of Life">
+  <title>Flower of Life</title>
+  <g fill="none" stroke="#8a8a8a" stroke-width="1.4">
+  <circle cx="100.00" cy="100.00" r="30.67"/>
+  <circle cx="69.33" cy="100.00" r="30.67"/>
+  <circle cx="84.67" cy="126.56" r="30.67"/>
+  <circle cx="84.67" cy="73.44" r="30.67"/>
+  <circle cx="115.33" cy="126.56" r="30.67"/>
+  <circle cx="115.33" cy="73.44" r="30.67"/>
+  <circle cx="130.67" cy="100.00" r="30.67"/>
+  <circle cx="38.67" cy="100.00" r="30.67"/>
+  <circle cx="54.00" cy="126.56" r="30.67"/>
+  <circle cx="69.33" cy="153.12" r="30.67"/>
+  <circle cx="54.00" cy="73.44" r="30.67"/>
+  <circle cx="100.00" cy="153.12" r="30.67"/>
+  <circle cx="69.33" cy="46.88" r="30.67"/>
+  <circle cx="130.67" cy="153.12" r="30.67"/>
+  <circle cx="100.00" cy="46.88" r="30.67"/>
+  <circle cx="146.00" cy="126.56" r="30.67"/>
+  <circle cx="130.67" cy="46.88" r="30.67"/>
+  <circle cx="146.00" cy="73.44" r="30.67"/>
+  <circle cx="161.33" cy="100.00" r="30.67"/>
+  <circle cx="100.0" cy="100.0" r="92.00"/>
+  </g>
+</svg>
