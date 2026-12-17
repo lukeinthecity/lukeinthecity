@@ -48,10 +48,11 @@ agents; no cloud. *Forthcoming.*
 forever": puppet anchors, a wire-service ticker, and a broadcast that
 runs whether or not anyone is watching.
 
-*The library* — a personal research library kept as a designed
-reading edition: clean texts typeset in a Decameron register, best
-version shelved, provenance recorded. Preservation as a daily habit
-rather than an emergency measure.
+*KPS — a Knowledge Production System* — the registry underneath my
+library, generalized: every work gets a stable number, its identity
+checked against DOI and ISBN before that number is minted, and the
+shelf kept separate from the registry. A version others can run for
+their own libraries is *Forthcoming.*
 
 #### ◆ &nbsp; ELSEWHERE
 
