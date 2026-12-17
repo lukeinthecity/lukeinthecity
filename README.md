@@ -49,11 +49,11 @@ forever": puppet anchors, a wire-service ticker, and a broadcast that
 runs whether or not anyone is watching.
 
 *KPS — a Knowledge Production System* — a generalized registry for
-works: every item gets a stable number, its identity checked against
-DOI and ISBN before that number is minted, and the shelf kept separate
-from the registry. My library is what I am doing with it; someone else
-might build something different on the same registry. A version others
-can run is *Forthcoming.*
+literary and academic works: every item gets a stable number, its
+identity checked against DOI and ISBN before that number is minted,
+and the shelf kept separate from the registry. My library is what I
+am doing with it; someone else might build something different on
+the same registry. A version others can run is *Forthcoming.*
 
 #### ◆ &nbsp; ELSEWHERE
 
