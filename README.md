@@ -55,9 +55,8 @@ favorites. A version others can run is *Forthcoming.*
 
 #### ◆ &nbsp; ELSEWHERE
 
-I sing Sacred Harp, play in an indie folk band, and mix records for
-friends. The folk thread and the software thread are the same thread:
-things made by hand, kept by the people who use them.
+I listen deeply to music, play in an indie folk band, and mix records.
+Just say no to fascist thought.
 
 [LinkedIn](https://www.linkedin.com/in/luke-shefski/)
 
