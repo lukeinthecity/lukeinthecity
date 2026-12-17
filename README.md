@@ -2,13 +2,12 @@
 
 <h3 align="center">L U K E &nbsp; S H E F S K I</h3>
 
-<p align="center"><i>Philadelphia · tools, toys, and a library</i></p>
+<p align="center"><i>Philadelphia</i></p>
 
 ---
 
-I BUILD TOOLS THAT I NEED and toys that I like. By training I am an
-anthropologist (MA, Monmouth); by practice a digital technician. Much
-of our culture is in danger of being buried or zeroed out by modern
+By training I am an anthropologist (MA, Monmouth); by practice, a digital
+technician. Much of our culture is in danger of being buried by modern
 algorithmic platforms, and I work to provide systems and services that
 can mitigate this risk.
 
