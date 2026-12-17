@@ -7,17 +7,14 @@
 ---
 
 I BUILD TOOLS THAT I NEED and toys that I like. By training I am an
-anthropologist (MA, Monmouth); by practice a technician on the computer
-science side — dataset building, automation, machine learning. The
-throughline of the work is grass-roots creative material in danger of
-being buried or zeroed out by modern algorithmic platforms, and the
-conviction that a local copy, well kept, is a preservation act.
+anthropologist (MA, Monmouth); by practice a digital technician. Much
+of our culture is in danger of being buried or zeroed out by modern
+algorithmic platforms, and I work to provide systems and services that
+can mitigate this risk.
 
-Most of what I make serves a personal operating system I call the
-Garden: local-first infrastructure that keeps a human's attention for
-what the human chose, with AI agents doing bounded work inside it.
-The public pieces below are the parts of that system that stand on
-their own.
+Many of these tools are derived from a personal operating system I call
+the Garden: local-first infrastructure that keeps a person's attention
+for whatever they choose, with AI agents doing reliable work inside it.
 
 #### ◆ &nbsp; SELECTED WORK
 
@@ -67,4 +64,4 @@ things made by hand, kept by the people who use them.
   <img src="flower-of-life.svg" width="72" alt="Flower of Life">
 </p>
 
-<p align="center"><i>Nothing in my attention but what I want there.</i></p>
+<p align="center"><i>Take it easy... but take it!</i></p>
