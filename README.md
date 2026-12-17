@@ -26,18 +26,21 @@ to spend time, not a feed to keep up with.
 — patient automation for claiming scarce free-tier cloud capacity:
 poll, retry, and provision when a slot opens.
 
-[Anchor Slicer — slice a portrait into puppet parts: face-landmark
-extraction and random anchor baking for OBS. *Forthcoming.*]
+**[Aura Bridge](https://github.com/lukeinthecity/aura-bridge)** — a small
+bridge that lets an agent's working state show on a PC's case lights:
+the machine tells you what the software is doing.
 
-[SFTEshow Public-Domain Media Database — public-domain media you can
-actually use, every item with its rights evidence attached.
-*Forthcoming.*]
+*Puppet Slicer* — slice a portrait into puppet parts for live
+animation: face landmarks, clean masks, random anchors. *Forthcoming.*
 
-[Lane Clock — a clock that tells agent time: scheduled AI wakes as
-orbiting hands. *Forthcoming.*]
+*Rights Finder* — public domain you can prove: whether you may use an
+item, with the rights evidence attached. *Forthcoming.*
 
-[Garden Party — a hash-chained message board for a human and their AI
-agents; no cloud. *Forthcoming.*]
+*Agentic Intranet* — an intranet your agent maintains, on your own
+hardware, behind your own tailnet. *Forthcoming.*
+
+*Party Line* — a hash-chained message board for a human and their AI
+agents; no cloud. *Forthcoming.*
 
 #### ◆ &nbsp; CURRENT WORK
 
